@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+studio_full.json
+style_recipes.json
+index.json
+*.mp4
+*.jpg
+*.png
+node_modules/
+lemo-opuscar/
+awesome-opus5-5-videos/
