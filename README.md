@@ -1,5 +1,10 @@
 # MatchLab
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Stars](https://img.shields.io/github/stars/ibnabassalugo/matchlab?style=social)](https://github.com/ibnabassalugo/matchlab)
+
 **Reverse-engineer any video's look, movement, and format — then reproduce it.**
 
 MatchLab is an open-source toolkit for faceless video creation. It answers one question:
