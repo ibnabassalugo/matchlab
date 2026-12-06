@@ -85,6 +85,15 @@ files before first use:
 
 (These will be moved to environment variables in a future release.)
 
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) — from path/config cleanup to a published PyPI package.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) — new renderers, better scoring, docs, and bug fixes are
+always welcome.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
